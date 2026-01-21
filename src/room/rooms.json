@@ -1,0 +1,653 @@
+[
+    {
+        "name": "Antechamber",
+        "image_path": "assets/images/rooms/rooms-37-46/antechamber.png",
+        "description": "A room before the main chamber.",
+        "doors": {
+            "north": {
+                "exists": false
+            },
+            "south": {
+                "exists": true,
+                "level": 2
+            },
+            "east": {
+                "exists": true,
+                "level": 2
+            },
+            "west": {
+                "exists": true,
+                "level": 2
+            }
+        },
+        "rarity": 0,
+        "color": "blue"
+    },
+    {
+        "name": "Vault",
+        "image_path": "assets/images/rooms/rooms-13-24/vault.png",
+        "description": "A room with a vault.",
+        "doors": {
+            "south": {
+                "exists": true,
+                "level": 1
+            }
+        },
+        "items": [
+            {
+                "type": "gold",
+                "amount": 40
+            }
+        ],
+        "gem_cost": 3,
+        "rarity": 3,
+        "color": "blue"
+    },
+    {
+        "name": "Chapel",
+        "image_path": "assets/images/rooms/red-rooms/chapel.png",
+        "description": "A quiet chapel.",
+        "doors": {
+            "south": {
+                "exists": true,
+                "level": 0
+            },
+            "east": {
+                "exists": true,
+                "level": 0
+            },
+            "west": {
+                "exists": true,
+                "level": 0
+            }
+        },
+        "rarity": 1,
+        "color": "red",
+        "effect": {
+            "type": "gain_gold",
+            "amount": -1
+        }
+    },
+    {
+        "name": "Bedroom",
+        "image_path": "assets/images/rooms/bedrooms/bedroom.png",
+        "description": "A cozy bedroom.",
+        "doors": {
+            "south": {
+                "exists": true,
+                "level": 0
+            },
+            "west": {
+                "exists": true,
+                "level": 0
+            }
+        },
+        "rarity": 1,
+        "color": "violet",
+        "effect": {
+            "type": "gain_steps_on_enter",
+            "amount": 2
+        }
+    },
+    {
+        "name": "Master Bedroom",
+        "image_path": "assets/images/rooms/bedrooms/master_bedroom.png",
+        "description": "The master bedroom.",
+        "doors": {
+            "south": {
+                "exists": true,
+                "level": 1
+            }
+        },
+        "rarity": 2,
+        "color": "violet",
+        "on_draw_effect": {
+            "type": "gain_steps_on_enter",
+            "amount": 5
+        }
+    },
+    {
+        "name": "Weight Room",
+        "image_path": "assets/images/rooms/red-rooms/weight_room.png",
+        "description": "A room for workout.",
+        "doors": {
+            "south": {
+                "exists": true,
+                "level": 0
+            },
+            "west": {
+                "exists": true,
+                "level": 0
+            },
+            "east": {
+                "exists": true,
+                "level": 0
+            },
+            "north": {
+                "exists": true,
+                "level": 0
+            }
+        },
+        "rarity": 1,
+        "color": "red",
+        "on_draw_effect": {
+            "type": "lose_steps",
+            "amount": 20
+        }
+    },
+    {
+        "name": "Commissary",
+        "image_path": "assets/images/rooms/shops/commissary.png",
+        "description": "A military-style supply store.",
+        "doors": {
+            "south": {
+                "exists": true,
+                "level": 0
+            },
+            "west": {
+                "exists": true,
+                "level": 0
+            }
+        },
+        "rarity": 0,
+        "color": "yellow"
+    },
+    {
+        "name": "Study",
+        "image_path": "assets/images/rooms/rooms-1-12/study.png",
+        "description": "A quiet study room with bookshelves.",
+        "doors": {
+            "south": {
+                "exists": true,
+                "level": 0
+            }
+        },
+        "rarity": 1,
+        "color": "blue",
+        "effect": {
+            "type": "redraw_with_gems"
+        }
+    },
+    {
+        "name": "Pantry",
+        "image_path": "assets/images/rooms/rooms-13-24/pantry.png",
+        "description": "A storage room with food supplies.",
+        "doors": {
+            "south": {
+                "exists": true,
+                "level": 0
+            },
+            "west": {
+                "exists": true,
+                "level": 0
+            }
+        },
+        "rarity": 1,
+        "color": "blue",
+        "effect": {
+            "type": "gain_gold",
+            "amount": 4
+        }
+    },
+    {
+        "name": "Walk-in Closet",
+        "image_path": "assets/images/rooms/rooms-1-12/walk_in_closet.png",
+        "description": "A spacious closet with storage.",
+        "doors": {
+            "south": {
+                "exists": true,
+                "level": 0
+            }
+        },
+        "rarity": 1,
+        "color": "blue",
+        "items": [
+            {
+                "type": "permanent",
+                "name": "shovel"
+            },
+            {
+                "type": "keys"
+            },
+            {
+                "type": "dice"
+            },
+            {
+                "type": "food",
+                "name": "cake"
+            }
+        ],
+        "gem_cost": 1
+    },
+    {
+        "name": "Den",
+        "image_path": "assets/images/rooms/rooms-13-24/den.png",
+        "description": "A cozy den with comfortable seating.",
+        "doors": {
+            "south": {
+                "exists": true,
+                "level": 0
+            },
+            "east": {
+                "exists": true,
+                "level": 0
+            },
+            "west": {
+                "exists": true,
+                "level": 0
+            }
+        },
+        "rarity": 1,
+        "color": "blue",
+        "items": [
+            {
+                "type": "gems"
+            }
+        ]
+    },
+    {
+        "name": "Rumpus Room",
+        "image_path": "assets/images/rooms/rooms-13-24/rumpus_room.png",
+        "description": "A recreational room for games and fun.",
+        "doors": {
+            "east": {
+                "exists": true,
+                "level": 1
+            }
+        },
+        "rarity": 2,
+        "color": "blue",
+        "effect": {
+            "type": "gain_gold",
+            "amount": 8
+        }
+    },
+    {
+        "name": "Office",
+        "image_path": "assets/images/rooms/rooms-13-24/office.png",
+        "description": "A professional office space.",
+        "doors": {
+            "west": {
+                "exists": true,
+                "level": 0
+            },
+            "south": {
+                "exists": true,
+                "level": 0
+            }
+        },
+        "rarity": 1,
+        "color": "blue",
+        "effect": {
+            "type": "gain_gold",
+            "amount": 5
+        }
+    },
+    {
+        "name": "Attic",
+        "image_path": "assets/images/rooms/rooms-1-12/attic.png",
+        "description": "A dusty attic space.",
+        "doors": {
+            "south": {
+                "exists": true,
+                "level": 0
+            }
+        },
+        "rarity": 1,
+        "color": "blue",
+        "effect": {
+            "type": "gain_steps_on_enter",
+            "amount": 2
+        },
+        "items": [
+            {
+                "type": "keys"
+            }
+        ]
+    },
+    {
+        "name": "Billiard Room",
+        "image_path": "assets/images/rooms/rooms-1-12/billiard_room.png",
+        "description": "A room with billiard tables for games.",
+        "doors": {
+            "west": {
+                "exists": true,
+                "level": 0
+            },
+            "south": {
+                "exists": true,
+                "level": 0
+            }
+        },
+        "rarity": 2,
+        "color": "blue"
+    },
+    {
+        "name": "Closet",
+        "image_path": "assets/images/rooms/rooms-1-12/closet.png",
+        "description": "A small storage closet.",
+        "doors": {
+            "south": {
+                "exists": true,
+                "level": 0
+            }
+        },
+        "rarity": 0,
+        "color": "blue",
+        "items": [
+            {
+                "type": "keys"
+            },
+            {
+                "type": "food",
+                "name": "apple"
+            }
+        ]
+    },
+    {
+        "name": "Gallery",
+        "image_path": "assets/images/rooms/rooms-1-12/gallery.png",
+        "description": "An art gallery with paintings.",
+        "doors": {
+            "south": {
+                "exists": true,
+                "level": 0
+            },
+            "north": {
+                "exists": true,
+                "level": 0
+            }
+        },
+        "rarity": 1,
+        "color": "blue"
+    },
+    {
+        "name": "Parlor",
+        "image_path": "assets/images/rooms/rooms-1-12/parlor.png",
+        "description": "A formal sitting room.",
+        "doors": {
+            "west": {
+                "exists": true,
+                "level": 0
+            },
+            "south": {
+                "exists": true,
+                "level": 0
+            }
+        },
+        "rarity": 1,
+        "color": "blue"
+    },
+    {
+        "name": "Rotunda",
+        "image_path": "assets/images/rooms/rooms-1-12/rotunda.png",
+        "description": "A circular room with a domed ceiling.",
+        "doors": {
+            "south": {
+                "exists": true,
+                "level": 0
+            },
+            "west": {
+                "exists": true,
+                "level": 0
+            }
+        },
+        "rarity": 2,
+        "color": "blue"
+    },
+    {
+        "name": "Spare Room",
+        "image_path": "assets/images/rooms/rooms-1-12/spare_room.png",
+        "description": "An extra room for guests.",
+        "doors": {
+            "east": {
+                "exists": true,
+                "level": 1
+            },
+            "north": {
+                "exists": true,
+                "level": 1
+            }
+        },
+        "rarity": 0,
+        "color": "blue"
+    },
+    {
+        "name": "Storeroom",
+        "image_path": "assets/images/rooms/rooms-1-12/storeroom.png",
+        "description": "A storage room for supplies.",
+        "doors": {
+            "south": {
+                "exists": true,
+                "level": 0
+            }
+        },
+        "rarity": 1,
+        "color": "blue",
+        "items": [
+            {
+                "type": "keys"
+            },
+            {
+                "type": "gems"
+            },
+            {
+                "type": "gold",
+                "amount": 1
+            }
+        ]
+    },
+    {
+        "name": "The Foundation",
+        "image_path": "assets/images/rooms/rooms-1-12/the_foundation.png",
+        "description": "The foundation level of the manor.",
+        "doors": {
+            "south": {
+                "exists": true,
+                "level": 0
+            },
+            "east": {
+                "exists": true,
+                "level": 0
+            },
+            "west": {
+                "exists": true,
+                "level": 0
+            }
+        },
+        "rarity": 2,
+        "color": "blue"
+    },
+    {
+        "name": "Ballroom",
+        "image_path": "assets/images/rooms/rooms-13-24/ballroom.png",
+        "description": "A grand ballroom for dancing.",
+        "doors": {
+            "west": {
+                "exists": true,
+                "level": 1
+            }
+        },
+        "rarity": 3,
+        "color": "blue",
+        "gem_cost": 2
+    },
+    {
+        "name": "Garage",
+        "image_path": "assets/images/rooms/rooms-13-24/garage.png",
+        "description": "A garage for vehicle storage.",
+        "doors": {
+            "south": {
+                "exists": true,
+                "level": 0
+            }
+        },
+        "rarity": 2,
+        "color": "blue",
+        "items": [
+            {
+                "type": "keys",
+                "amount": 3
+            }
+        ]
+    },
+    {
+        "name": "Locker Room",
+        "image_path": "assets/images/rooms/rooms-13-24/locker_room.png",
+        "description": "A room with lockers for storage.",
+        "doors": {
+            "south": {
+                "exists": true,
+                "level": 0
+            },
+            "north": {
+                "exists": true,
+                "level": 0
+            }
+        },
+        "rarity": 0,
+        "color": "blue"
+    },
+    {
+        "name": "Music Room",
+        "image_path": "assets/images/rooms/rooms-13-24/music_room.png",
+        "description": "A room with musical instruments.",
+        "doors": {
+            "north": {
+                "exists": true,
+                "level": 0
+            }
+        },
+        "rarity": 2,
+        "color": "blue",
+        "items": [
+            {
+                "type": "keys",
+                "amount": 2
+            }
+        ]
+    },
+    {
+        "name": "Nook",
+        "image_path": "assets/images/rooms/rooms-13-24/nook.png",
+        "description": "A small cozy corner room.",
+        "doors": {
+            "south": {
+                "exists": true,
+                "level": 0
+            },
+            "west": {
+                "exists": true,
+                "level": 0
+            }
+        },
+        "rarity": 1,
+        "color": "blue",
+        "items": [
+            {
+                "type": "keys"
+            }
+        ]
+    },
+    {
+        "name": "Foyer",
+        "image_path": "assets/images/rooms/hallways/foyer.png",
+        "description": "An entrance foyer area.",
+        "doors": {
+            "north": {
+                "exists": true,
+                "level": 0
+            },
+            "south": {
+                "exists": true,
+                "level": 0
+            }
+        },
+        "rarity": 1,
+        "color": "orange"
+    },
+    {
+        "name": "Hallway",
+        "image_path": "assets/images/rooms/hallways/hallway.png",
+        "description": "A standard hallway.",
+        "doors": {
+            "east": {
+                "exists": true,
+                "level": 0
+            },
+            "south": {
+                "exists": true,
+                "level": 0
+            },
+            "west": {
+                "exists": true,
+                "level": 0
+            }
+        },
+        "rarity": 0,
+        "color": "orange"
+    },
+    {
+        "name": "Passageway",
+        "image_path": "assets/images/rooms/hallways/passageway.png",
+        "description": "A narrow passageway.",
+        "doors": {
+            "east": {
+                "exists": true,
+                "level": 0
+            },
+            "west": {
+                "exists": true,
+                "level": 0
+            },
+            "north": {
+                "exists": true,
+                "level": 0
+            },
+            "south": {
+                "exists": true,
+                "level": 0
+            }
+        },
+        "rarity": 1,
+        "color": "orange"
+    },
+    {
+        "name": "Guest Bedroom",
+        "image_path": "assets/images/rooms/bedrooms/guest_bedroom.png",
+        "description": "A bedroom for guests.",
+        "doors": {
+            "south": {
+                "exists": true,
+                "level": 0
+            }
+        },
+        "rarity": 1,
+        "color": "violet",
+        "effect": {
+            "type": "gain_steps_on_enter",
+            "amount": 10
+        }
+    },
+    {
+        "name": "Courtyard",
+        "image_path": "assets/images/rooms/green-rooms/courtyard.png",
+        "description": "An outdoor courtyard.",
+        "doors": {
+            "south": {
+                "exists": true,
+                "level": 0
+            },
+            "east": {
+                "exists": true,
+                "level": 0
+            },
+            "west": {
+                "exists": true,
+                "level": 0
+            }
+        },
+        "rarity": 2,
+        "color": "green"
+    }
+]
